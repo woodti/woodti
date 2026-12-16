@@ -32,9 +32,9 @@
 
 | App | What it does | Links |
 | :--- | :--- | :--- |
-| [**Noda · 诺达画板**](https://github.com/woodti/noda) | Pure Swift infinite whiteboard (Excalidraw × Draw.io) with `noda` CLI & Agent Skill for Claude Code / Codex | ![Stars](https://img.shields.io/github/stars/woodti/noda?style=flat-square&color=4263EB) · [Website](https://woodui.com/noda/en/) |
-| [**Whisk · 轻扫**](https://github.com/woodti/whisk) | ~3 MB pure Swift Mac cleaner — scans caches & dev junk in < 2s with reversible Trash cleanup & AI review | ![Stars](https://img.shields.io/github/stars/woodti/whisk?style=flat-square&color=0CA678) · [Website](https://woodui.com/whisk/) |
-| [**QuotaBar**](https://github.com/woodti/QuotaBar) | Native macOS menu bar quota dashboard for Codex and Claude Code, 100% local-only | ![Release](https://img.shields.io/github/v/release/woodti/QuotaBar?style=flat-square&color=111827&label=release) · [Releases](https://github.com/woodti/QuotaBar/releases/latest) |
+| [**Noda · 诺达画板**](https://github.com/woodti/noda) | Pure Swift infinite whiteboard (Excalidraw × Draw.io) with `noda` CLI & Agent Skill for Claude Code / Codex | [![Stars](https://img.shields.io/github/stars/woodti/noda?style=flat-square&color=4263EB)](https://github.com/woodti/noda)<br />[woodui.com/noda](https://woodui.com/noda/en/) |
+| [**Whisk · 轻扫**](https://github.com/woodti/whisk) | ~3 MB pure Swift Mac cleaner — scans caches & dev junk in < 2s with reversible Trash cleanup & AI review | [![Stars](https://img.shields.io/github/stars/woodti/whisk?style=flat-square&color=0CA678)](https://github.com/woodti/whisk)<br />[woodui.com/whisk](https://woodui.com/whisk/) |
+| [**QuotaBar**](https://github.com/woodti/QuotaBar) | Native macOS menu bar quota dashboard for Codex and Claude Code, 100% local-only | [![Release](https://img.shields.io/github/v/release/woodti/QuotaBar?style=flat-square&color=111827&label=release)](https://github.com/woodti/QuotaBar/releases/latest)<br />[Releases](https://github.com/woodti/QuotaBar/releases/latest) |
 
 ```bash
 # Install WoodUI native macOS apps via Homebrew
@@ -45,20 +45,20 @@ brew install --cask woodti/tap/noda woodti/tap/whisk woodti/tap/quotabar
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
-| [**PyCraft**](https://github.com/woodti/PyCraft) | Browser-runnable Python syntax guide tailored for LeetCode practice — zero setup required | ![Stars](https://img.shields.io/github/stars/woodti/PyCraft?style=flat-square&color=3776AB) · [pycraft.cn](https://www.pycraft.cn/) |
-| [**MoPai · 墨排**](https://github.com/woodti/mopai) | Write Markdown once, publish cleanly to WeChat Official Accounts, Xiaohongshu cards & X threads | ![Stars](https://img.shields.io/github/stars/woodti/mopai?style=flat-square&color=7950F2) · [Live](https://woodti.github.io/mopai/) |
-| [**LakeDrop**](https://github.com/woodti/lakedrop) | Fast local-first desktop data explorer for Parquet, CSV, JSONL, Arrow & Excel with instant SQL | ![Stars](https://img.shields.io/github/stars/woodti/lakedrop?style=flat-square&color=0EA5E9) |
-| [**remote-fileshare**](https://github.com/woodti/remote-fileshare) | Send screenshots & files from your browser to Claude Code / Codex CLI on remote Linux (`npx` / `uvx`) | ![Stars](https://img.shields.io/github/stars/woodti/remote-fileshare?style=flat-square&color=111827) |
-| [**ShotFrame**](https://github.com/woodti/shotframe) · [**PixSmith**](https://github.com/woodti/pixsmith) | Pure in-browser screenshot device-frame beautifier & WebGPU AI image toolbox (zero uploads) | [ShotFrame](https://woodti.github.io/shotframe/) · [PixSmith](https://woodti.github.io/pixsmith/) |
+| [**PyCraft**](https://github.com/woodti/PyCraft) | Browser-runnable Python syntax guide tailored for LeetCode practice — zero setup required | [![Stars](https://img.shields.io/github/stars/woodti/PyCraft?style=flat-square&color=3776AB)](https://github.com/woodti/PyCraft)<br />[pycraft.cn](https://www.pycraft.cn/) |
+| [**MoPai · 墨排**](https://github.com/woodti/mopai) | Write Markdown once, publish cleanly to WeChat Official Accounts, Xiaohongshu cards & X threads | [![Stars](https://img.shields.io/github/stars/woodti/mopai?style=flat-square&color=7950F2)](https://github.com/woodti/mopai)<br />[Live Demo](https://woodti.github.io/mopai/) |
+| [**LakeDrop**](https://github.com/woodti/lakedrop) | Fast local-first desktop data explorer for Parquet, CSV, JSONL, Arrow & Excel with instant SQL | [![Stars](https://img.shields.io/github/stars/woodti/lakedrop?style=flat-square&color=0EA5E9)](https://github.com/woodti/lakedrop) |
+| [**remote-fileshare**](https://github.com/woodti/remote-fileshare) | Send screenshots & files from your browser to Claude Code / Codex CLI on remote Linux (`npx` / `uvx`) | [![Stars](https://img.shields.io/github/stars/woodti/remote-fileshare?style=flat-square&color=111827)](https://github.com/woodti/remote-fileshare) |
+| [**ShotFrame**](https://github.com/woodti/shotframe) · [**PixSmith**](https://github.com/woodti/pixsmith) | Pure in-browser screenshot device-frame beautifier & WebGPU AI image toolbox (zero uploads) | [ShotFrame](https://woodti.github.io/shotframe/)<br />[PixSmith](https://woodti.github.io/pixsmith/) |
 
 ---
 
 ### Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,apple,ts,js,py,astro,tailwind,cloudflare,sqlite,git,github,bash&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,apple,ts,js,py,astro,tailwind,cloudflare,sqlite,git,github,bash&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=swift,apple,ts,js,py,astro,tailwind,cloudflare,sqlite,git,github,bash&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cjs%2Cpy%2Castro%2Ctailwind%2Ccloudflare%2Csqlite%2Cgit%2Cgithub%2Cbash&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cjs%2Cpy%2Castro%2Ctailwind%2Ccloudflare%2Csqlite%2Cgit%2Cgithub%2Cbash&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cjs%2Cpy%2Castro%2Ctailwind%2Ccloudflare%2Csqlite%2Cgit%2Cgithub%2Cbash&theme=light" />
 </picture>
 
 ---
@@ -69,11 +69,12 @@ brew install --cask woodti/tap/noda woodti/tap/whisk woodti/tap/quotabar
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=woodti&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&ring_color=58a6ff" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=woodti&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f6f8fa&title_color=4263eb&icon_color=4263eb&text_color=24292f&ring_color=4263eb" />
-    <img width="49%" alt="woodti GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=woodti&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f6f8fa&title_color=4263eb&icon_color=4263eb&text_color=24292f&ring_color=4263eb" />
+    <img height="182" alt="woodti GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=woodti&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f6f8fa&title_color=4263eb&icon_color=4263eb&text_color=24292f&ring_color=4263eb" />
   </picture>
+  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&hide_border=true&bg_color=f6f8fa&title_color=4263eb&text_color=24292f" />
-    <img width="49%" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&hide_border=true&bg_color=f6f8fa&title_color=4263eb&text_color=24292f" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&card_width=360&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&card_width=360&hide_border=true&bg_color=f6f8fa&title_color=4263eb&text_color=24292f" />
+    <img height="182" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=woodti&layout=compact&langs_count=8&card_width=360&hide_border=true&bg_color=f6f8fa&title_color=4263eb&text_color=24292f" />
   </picture>
 </p>
